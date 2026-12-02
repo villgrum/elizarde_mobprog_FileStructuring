@@ -4,7 +4,7 @@ import 'package:elizarde_mobprog/widgets/custom_text.dart';
 import 'package:elizarde_mobprog/widgets/like_button.dart';
 import 'package:elizarde_mobprog/widgets/comment_button.dart';
 import 'package:material_ui/material_ui.dart';
-class NewsfeedCard extends StatelessWidget {
+class PostCard extends StatelessWidget {
  final String userName;
  final String postContent;
  final String date;
@@ -12,7 +12,7 @@ class NewsfeedCard extends StatelessWidget {
  final bool? hasImage;
  final String? avatarPath;
  final String? postImagePath;
- const NewsfeedCard({
+ const PostCard({
    super.key,
    required this.userName,
    required this.postContent,
